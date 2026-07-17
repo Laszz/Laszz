@@ -1,14 +1,15 @@
 ## 👋 Hi there!, I'm Laszz!
 
-Passionate about mobile development, I'm dedicated to crafting exceptional user experiences.  My informatics background allows me to create innovative and user-centric mobile applications that are not only high-performing but also intuitive and enjoyable to use, ultimately solving real-world problems and delighting users.
+I'm a Fullstack Web Developer and Informatics student passionate about building modern, scalable, and secure web applications. I enjoy transforming ideas into digital solutions by combining clean architecture, responsive user interfaces, and reliable backend systems. I'm also interested in cybersecurity and continuously improving my software engineering skills.
 
 ### 💡 About Me:
 
-- 📱 Mobile Enthusiast
-- 🛠 Proficient in Kotlin and Flutter.
-- 🚀 Building user-friendly and performant mobile applications.
-- 🎨 Focused on creating seamless and engaging user experiences.
-- 🤝 Open for collaboration on Mobile app projects.
+- 💻 Fullstack Web Developer
+- ⚛️ Experienced with Laravel, Next.js, React, and TypeScript.
+- 🛠 Building modern, scalable, and responsive web applications.
+- 🔒 Interested in cybersecurity and secure web development.
+- 🚀 Passionate about clean architecture, performance, and user experience.
+- 🤝 Open for collaboration on web development projects.
 
 ### 📫 Connect with Me:
 
@@ -16,58 +17,27 @@ Passionate about mobile development, I'm dedicated to crafting exceptional user 
 - [LinkedIn](https://www.linkedin.com/in/alif-naufal-nirwasita-444575322/)
 - [Personal Website](https://portofolio-seven-rho-38.vercel.app/)
 
-Let's connect and build the future together!
+Let's build modern and impactful web applications together!
 
-# 💻 My favorite tools and technologies
-<div style="display: flex; align-items: flex-start; align: center">
-<table align="center">
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=androidstudio" width="48" height="48" alt="Android Studio" />
-      <br>Android Studio
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VSCode" />
-      <br>VSCode
-    </td>
-    <td align="center" width="96"> 
-      <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
-      <br>GitHub
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" />
-      <br>Kotlin
-    </td>
-  </tr>
+# 💻 My Favorite Tools & Technologies
 
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" />
-      <br>Figma
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=dart" width="48" height="48" alt="Dart" />
-      <br>Dart
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" />
-      <br>Flutter
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" />
-      <br>Firebase
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
-      <br>MySQL
-    </td>
-  </tr>
-</table>
-<br><br>
+<div align="center">
+
+| Frontend | Backend | Database | Tools |
+|----------|----------|----------|-------|
+| Next.js | Laravel | MySQL | VS Code |
+| React | PHP | PostgreSQL | Git |
+| TypeScript | Node.js | Prisma | GitHub |
+| Tailwind CSS | REST API | Firebase | Figma |
+
 </div>
 
-<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="e" style="max-width: 100%;">
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,tailwind,laravel,php,nodejs,prisma,mysql,postgres,firebase,git,github,vscode,figma" />
+
+</div>
+
+<br>
+
+<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" style="max-width: 100%;">
