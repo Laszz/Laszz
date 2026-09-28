@@ -1,17 +1,17 @@
-## 👋 Hi there!, I'm Laszz!
+## Hi there!, I'm Laszz!
 
 I'm a Fullstack Web Developer and Informatics student passionate about building modern, scalable, and secure web applications. I enjoy transforming ideas into digital solutions by combining clean architecture, responsive user interfaces, and reliable backend systems. I'm also interested in cybersecurity and continuously improving my software engineering skills.
 
-### 💡 About Me:
+### About Me:
 
-- 💻 Fullstack Web Developer
-- ⚛️ Experienced with Laravel, Next.js, React, and TypeScript.
-- 🛠 Building modern, scalable, and responsive web applications.
-- 🔒 Interested in cybersecurity and secure web development.
-- 🚀 Passionate about clean architecture, performance, and user experience.
-- 🤝 Open for collaboration on web development projects.
+- Fullstack Web Developer
+- Experienced with Laravel, Next.js, React, and TypeScript.
+- Building modern, scalable, and responsive web applications.
+- Interested in cybersecurity and secure web development.
+- Passionate about clean architecture, performance, and user experience.
+- Open for collaboration on web development projects.
 
-### 📫 Connect with Me:
+### Connect with Me:
 
 - [GitHub](https://github.com/Laszz)
 - [LinkedIn](https://www.linkedin.com/in/alif-naufal-nirwasita-444575322/)
@@ -19,7 +19,7 @@ I'm a Fullstack Web Developer and Informatics student passionate about building 
 
 Let's build modern and impactful web applications together!
 
-# 💻 My Favorite Tools & Technologies
+# My Favorite Tools & Technologies
 
 <div align="center">
 
