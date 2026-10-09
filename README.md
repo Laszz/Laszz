@@ -15,7 +15,7 @@ I'm a Fullstack Web Developer and Informatics student passionate about building 
 
 - [GitHub](https://github.com/Laszz)
 - [LinkedIn](https://www.linkedin.com/in/alif-naufal-nirwasita-444575322/)
-- [Personal Website](https://portofolio-seven-rho-38.vercel.app/)
+- [Personal Website](https://laszz.vercel.app/)
 
 Let's build modern and impactful web applications together!
 
