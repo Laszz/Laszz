@@ -1,10 +1,10 @@
 ## Hi there!, I'm Laszz!
 
-I'm a Fullstack Web Developer and Informatics student passionate about building modern, scalable, and secure web applications. I enjoy transforming ideas into digital solutions by combining clean architecture, responsive user interfaces, and reliable backend systems. I'm also interested in cybersecurity and continuously improving my software engineering skills.
+I'm a Junior Fullstack Web Developer and Informatics student passionate about building modern, scalable, and secure web applications. I enjoy transforming ideas into digital solutions by combining clean architecture, responsive user interfaces, and reliable backend systems. I'm also interested in cybersecurity and continuously improving my software engineering skills.
 
 ### About Me:
 
-- Fullstack Web Developer
+- Junior Fullstack Web Developer
 - Experienced with Laravel, Next.js, React, and TypeScript.
 - Building modern, scalable, and responsive web applications.
 - Interested in cybersecurity and secure web development.
